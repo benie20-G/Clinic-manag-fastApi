@@ -1,3 +1,7 @@
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from fastapi import FastAPI
 from app.database import engine, Base
 from app.routers import patients, doctors, appointments, billing,medical_records
